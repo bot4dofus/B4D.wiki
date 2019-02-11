@@ -1,0 +1,1 @@
+Expliquer le fonctionnement global du bot
