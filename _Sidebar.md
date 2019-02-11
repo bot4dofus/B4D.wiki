@@ -13,5 +13,5 @@
 **Contribution**
 - [Prérequis](https://github.com/LucBerge/B4D/wiki/Pr%C3%A9requis)
 - [Prendre en main les API](https://github.com/LucBerge/B4D/wiki/Prendre-en-main-les-API)
-- [Nouveaux programmes](https://github.com/LucBerge/B4D/wiki/Nouveaux-programmes)
+- [Créer un programme](https://github.com/LucBerge/B4D/wiki/Cr%C3%A9er-un-programme)
 - [API & dev](https://github.com/LucBerge/B4D/wiki/API-et-dev)
