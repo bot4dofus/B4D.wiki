@@ -1,0 +1,1 @@
+Expliquer à quoi servent les rapports d'erreurs
