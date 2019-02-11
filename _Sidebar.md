@@ -4,8 +4,8 @@ B4D
 - A propos
 
 Utilisation
-- Installation
-- Configuration
+- [Installation](https://github.com/LucBerge/B4D/wiki/Installation)
+- [Configuration](https://github.com/LucBerge/B4D/wiki/Configuration)
 - Tutoriels
 - Programmes
 - Rapport d'erreurs
