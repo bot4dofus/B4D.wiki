@@ -1,0 +1,1 @@
+Prérequis pour le dev Git + Eclipse
