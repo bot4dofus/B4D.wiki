@@ -1,4 +1,4 @@
-Afin de vérifier la bonne configuration du bot, vous pouvez lancer les tutoriaux dans l'onglet `Programmes`.
+Afin de vérifier la bonne configuration du bot, vous pouvez lancer les tutoriels dans l'onglet `Programmes`.
 
 **API transports**
 - Tutoriel 1
