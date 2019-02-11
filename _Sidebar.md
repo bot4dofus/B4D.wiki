@@ -12,5 +12,6 @@ Utilisation
 
 Contribution
 - [Prérequis]()
-- [Programmes]()
+- [Prendre en main les API]()
+- [Nouveaux programmes]()
 - [APIs & dev]()
