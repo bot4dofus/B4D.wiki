@@ -1,1 +1,1 @@
-Informations complémentaires sur B4D
+Ce bot à été conçu par @LucBerge et est sous License MIT.
