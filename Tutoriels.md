@@ -1,7 +1,7 @@
 Afin de vérifier la bonne configuration du bot, vous pouvez lancer les tutoriels dans l'onglet `Programmes` en sélectionnant la catégories `Tutorial`.
 
 **API des messages**
-- Tutoriel 1 : Afin le prochain du chat
+- Tutoriel 1 : Affiche le prochain message du chat.
 - Tutoriel 2 : Envoi un message privé à un partenaire et répond "ça va ?" à la prochaine réponse.
 - Tutoriel 3 : Répond "C'est qui moi ?" aux 3 premiers messages du canal commerce contenants "moi".
 
