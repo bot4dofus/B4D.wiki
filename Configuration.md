@@ -9,7 +9,7 @@ Rendez-vous dans l'onglet `Réglages` et spécifiez toutes les coordonnées.
 
 Toujours pour des raisons graphiques, vous devez renseigner les personnages sur lequels vous voulez jouer ainsi que la position des potions de transport.
 
-Rendez-vous dans l'onglet `Personnages`, ajoutez un personnage et spécifiez un maximum de coordonnées.
+Rendez-vous dans l'onglet `Personnages`, ajoutez un personnage et renseignez un maximum d'informations.
 
 NB : Le nom de compte et mot de passe sont utilisés pour connecter automatiquement tous vos comptes.
 Si vous n'avez pas confiance, vous pouvez entrer un faux nom de compte et un faux mot de passe.
