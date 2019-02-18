@@ -4,4 +4,4 @@ B4D inclus un système de gestion des erreurs permettant de signaler aux dévelo
 
 **Fonctionnement**
 
-Lorsque vous choisissez "Envoyer le rapport d'erreur", la trace de l'erreur est ajoutée au fichier "errors.txt". Lorsque ce fichier fait plus de 100 lignes, celui-ci sera envoyé par mail aux développeurs.
+Chaque erreur est ajoutée au fichier "errors.txt". Lorsque ce fichier fait plus de 100 lignes, l'utilisateur aura la possibilité d'envoyer le fichier. Il est important que la communauté nous aide à corriger les bugs de B4D.
