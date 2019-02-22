@@ -6,7 +6,7 @@ Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il
 - Reproduction des dragodindes
 - Almanax
 
-Ce bot est capable de :
+**Ce bot est capable de :**
 
 - Se déplacer en utilisant tous les moyens de transport
 - Communiquer avec des joueurs
