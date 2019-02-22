@@ -1,1 +1,1 @@
-Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous License MIT.
+Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous [License MIT](https://github.com/LucBerge/B4D/blob/master/LICENSE).
