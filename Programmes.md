@@ -22,7 +22,8 @@ Les options sont cumulables et seront exécutées chronologiquement.
 ![](https://www.pixenli.com/image/D3Y8GE9T)
 ### 4. Lancement
 Un simple bouton permet de lancer le programme.
-Si celui-ci n'est pas visible, c'est que vous avez oublié de configurer le bot.
+
+_NB : Si celui-ci n'est pas visible, vous devez d'abord [configurer l'écran](https://github.com/LucBerge/B4D/wiki/Configuration#%C3%89cran) et [ajouter au moins un personnage](https://github.com/LucBerge/B4D/wiki/Configuration#personnages)._
 
 ![](https://www.pixenli.com/image/ATUFHZW8)
 ## Programmes
