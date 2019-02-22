@@ -1,3 +1,1 @@
-[Accueil](https://github.com/LucBerge/B4D/wiki) - 
-[Déclarer une erreur](https://github.com/LucBerge/B4D/issues) - 
-[A propos](https://github.com/LucBerge/B4D/wiki/A-propos)
+[Accueil](https://github.com/LucBerge/B4D/wiki) - [Erreurs](https://github.com/LucBerge/B4D/issues) - [Auteurs](https://github.com/LucBerge) - [Licence](https://github.com/LucBerge/B4D/blob/master/LICENSE)
