@@ -17,4 +17,4 @@ Tous les programmes (sauf celui de connexion automatique) fonctionneront correct
 
 Pour chaque personnages, renseignez un maximum d'informations graphiques tel que les raccourcies de potions de transport.
 
-![](https://www.pixenli.com/image/SQfNomRv)
+![](https://www.pixenli.com/image/zGkL9Qlt)
