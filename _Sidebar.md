@@ -6,7 +6,6 @@
 **Utilisation**
 - [Installation](https://github.com/LucBerge/B4D/wiki/Installation)
 - [Configuration](https://github.com/LucBerge/B4D/wiki/Configuration)
-- [Tutoriels](https://github.com/LucBerge/B4D/wiki/Tutoriels)
 - [Programmes](https://github.com/LucBerge/B4D/wiki/Programmes)
 - [Rapport d'erreurs](https://github.com/LucBerge/B4D/wiki/Rapports-d'erreurs)
 
