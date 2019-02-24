@@ -5,6 +5,9 @@ B4D étant graphique, vous devrez configurer le bot en fonction de votre écran.
 _NB : La position de la barre de chat est calculée automatiquement à partir du menu et du status._ 
 
 ![](https://www.pixenli.com/image/_rB9ypU5)
+
+***
+
 ## Personnages
 Toujours pour des raisons graphiques, vous devez renseigner les personnages avec lesquels vous voulez jouer. Chaque personne possède ces propres caractéristiques.ainsi que la position des potions de transport.
 
