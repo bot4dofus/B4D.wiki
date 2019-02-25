@@ -9,7 +9,7 @@ _NB : La position de la barre de chat est calculée automatiquement à partir du
 ***
 
 ## Personnages
-Toujours pour des raisons graphiques, vous devez renseigner les personnages avec lesquels vous voulez jouer. Chaque personne possède ces propres caractéristiques.ainsi que la position des potions de transport.
+Toujours pour des raisons graphiques, vous devez renseigner les personnages avec lesquels vous voulez jouer. Chaque personne possède ces propres caractéristiques ainsi que la position des potions de transport.
 
 _NB : Le nom de compte et mot de passe sont utilisés pour connecter automatiquement tous vos comptes.
 Si vous n'avez pas confiance, vous pouvez entrer un faux nom de compte et un faux mot de passe.
@@ -21,3 +21,6 @@ Tous les programmes (sauf celui de connexion automatique) fonctionneront correct
 Pour chaque personnages, renseignez un maximum d'informations graphiques tel que les raccourcies de potions de transport.
 
 ![](https://www.pixenli.com/image/zGkL9Qlt)
+
+## Dofus
+Assurez-vous que le thème utilisé est celui par défaut. Pour cela, allez dans `Réglages`, `Thèmes` et sélectionnez `darkStone`.
