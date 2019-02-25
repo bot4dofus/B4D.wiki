@@ -1,5 +1,17 @@
 ## Prérequis
-Ce bot a été écrit en java ce qui permet de le rendre compatible avec tous les systèmes d'exploitations. Vous devez avoir [java 32-bit](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) installé sur votre ordinateur.
+Ce bot a été écrit en java ce qui permet de le rendre compatible avec tous les systèmes d'exploitations. Vous devez avoir vous assurer d'avoir java 32-bit d'installé sur votre ordinateur.
+### Windows
+- [Télécharger et installer java 32-bit](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
+Si vous avez plusieurs jvm installées, il faut modifier la version par défaut :
+- [Changer la version par défaut de java](https://java.com/en/download/help/update_runtime_settings.xml).
+
+### Linux
+- Ouvrir un terminal
+- Taper `sudo apt-get openjdk-8-jre:i586` pour télécharger et installer java 32-bit.
+
+Si vous avez plusieurs jvm installées, il faut modifier la version par défaut :
+- Taper `sudo update-alternatives --config java` et choisissez la version java 32-bit.
 
 ## Installation
 ### Windows
