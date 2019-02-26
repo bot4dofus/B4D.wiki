@@ -25,7 +25,7 @@ Si vous avez plusieurs jvm installées, il faut modifier la version par défaut 
 - Ouvrir un terminal
 - Télécharger la librairie libstdc++2.10 `sudo wget http://archive.debian.org/debian/pool/main/g/gcc-2.95/libstdc++2.10-glibc2.2_2.95.4-27_i386.deb`
 - Installer la librairie `sudo dpkg -i libstdc++2.10-glibc2.2_2.95.4-27_i386.deb`
-- Lancer B4D en double cliquant sur B4D.jar
+- Lancer B4D `sudo java -Djava.library.path="." -jar Test.jar`.
 
 ### Mac
 _Non compatible pour l'instant_
