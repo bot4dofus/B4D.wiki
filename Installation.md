@@ -30,7 +30,7 @@ Si vous avez plusieurs jvm installées, il faut modifier la version par défaut 
 ### Mac
 _Non compatible pour l'instant_
 
-**Rien ne se passe en double cliquant sur B4D.jar ?**
+**Rien ne se passe en lançant B4D ?**
 
 - Ouvrir un terminal de commandes.
 - Taper `java -version`
