@@ -8,7 +8,7 @@ Si vous avez plusieurs jvm installées, il faut modifier la version par défaut 
 
 ### Linux
 - Ouvrir un terminal
-- Taper `sudo apt-get openjdk-8-jre:i586` pour télécharger et installer java 32-bit.
+- Taper `sudo apt-get openjdk-8-jre:i386` pour télécharger et installer java 32-bit.
 
 Si vous avez plusieurs jvm installées, il faut modifier la version par défaut :
 - Taper `sudo update-alternatives --config java` et choisissez la version java 32-bit.
