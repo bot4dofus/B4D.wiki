@@ -35,4 +35,4 @@ _Non compatible pour l'instant_
 
 - Ouvrir un terminal de commandes.
 - Taper `java -version`
-- Si la réponse contient `Java HotSport(TM) 64-Bit`, merci d'installer java 32-bit et de vous référer à [l'issue #5](https://github.com/LucBerge/B4D/issues/5)
+- Si la réponse contient `Java HotSpot(TM) 64-Bit`, merci d'installer java 32-bit et de vous référer à [l'issue #5](https://github.com/LucBerge/B4D/issues/5)
