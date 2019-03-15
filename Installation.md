@@ -36,3 +36,7 @@ _Non compatible pour l'instant_
 - Ouvrir un terminal de commandes.
 - Taper `java -version`
 - Si la réponse contient `Java HotSpot(TM) 64-Bit`, merci d'installer java 32-bit et de vous référer à [l'issue #5](https://github.com/LucBerge/B4D/issues/5)
+
+***
+
+Encore une dernière petite étape avant de pouvoir utiliser le bot. Il faut le [configurer](https://github.com/LucBerge/B4D/wiki/Configuration).
