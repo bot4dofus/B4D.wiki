@@ -24,3 +24,7 @@ Pour chaque personnages, renseignez un maximum d'informations graphiques tel que
 
 ## Dofus
 Assurez-vous que le thème utilisé est celui par défaut. Pour cela, allez dans `Réglages`, `Thèmes` et sélectionnez `darkStone`.
+
+***
+
+Tu peux désormais [lancer des programmes](https://github.com/LucBerge/B4D/wiki/Programmes).
