@@ -57,4 +57,6 @@ Pour plus de renseignements, vous pouvez aller jetter un oeil du côté de la [J
 
 Dans le fichier `Program.java` qui se trouve dans le paquet `fr.B4D.program`. Vous devez ajouter votre programme à la liste des programmes en ajoutant la ligne `programs.add(MA_CLASSE.MON_PROGRAMME)`.
 
+***
+
 Maintenant que vous savez comment créer un nouveau programme, il vous faut [prendre en mains les API](https://github.com/LucBerge/B4D/wiki/Prendre-en-main-les-API) pour communiquer, échanger, vous déplacer...
