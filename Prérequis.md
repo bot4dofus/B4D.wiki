@@ -39,3 +39,7 @@ Base directory : `${project_loc:B4D}`
 Goals : `package`
 
 - Run
+
+***
+
+Maintenant que tout fonctionne, tu peux commencer à coder et [créer ton premier programme](https://github.com/LucBerge/B4D/wiki/Cr%C3%A9er-un-programme).
