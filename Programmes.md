@@ -49,3 +49,7 @@ _Lieux, Catégorie, Sous-catégorie, Nom : Description_
 - [Aucun, Tutorial, Transport API, Tutorial 2](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/TransportAPI.java) : Se rend au zaap enregistré par le joueur.
 ### Jeux
 - [Astrub, Jeux, Argent, Loto](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/Loto.java) : Réalise une loterie avec des joueurs et affiche le pari des joueurs dans un googlesheet.
+
+***
+
+Quelque chose s'est mal passé pendant un programme ? [Signal le !](https://github.com/LucBerge/B4D/wiki/Rapports-d'erreurs)
