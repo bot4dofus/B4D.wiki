@@ -13,3 +13,7 @@ Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il
 - [x] Réaliser des échanges d'argent avec des joueurs
 - [ ] Gérer des combats simples
 - [ ] Connecter tous vos comptes simultanément
+
+***
+
+Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous [Licence MIT](https://github.com/LucBerge/B4D/blob/master/LICENSE).
