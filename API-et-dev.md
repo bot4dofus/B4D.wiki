@@ -1,1 +1,1 @@
-Pour contribuer au développement du projet et aux API, merci de contacter l'auteur à l'adresse suivant : lucas.bergeron@outlook.fr
+Pour contribuer au développement du projet et aux API, merci de contacter l'auteur à l'adresse suivante : lucas.bergeron@outlook.fr
