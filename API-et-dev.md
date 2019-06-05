@@ -1,1 +1,1 @@
-Comment contribuer au développement et aux API
+Pour contribuer au développement du projet et aux API, merci de contacter l'auteur à l'adresse suivant : lucas.bergeron@outlook.fr
