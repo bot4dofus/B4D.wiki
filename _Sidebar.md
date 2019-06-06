@@ -3,8 +3,8 @@
 - [Fonctionnement](https://github.com/LucBerge/B4D/wiki/Fonctionnement) / [_Functioning_](https://github.com/LucBerge/B4D/wiki/Functioning)
 
 **Utilisation**
-- [Installation](https://github.com/LucBerge/B4D/wiki/Installation) / [_Install_](https://github.com/LucBerge/B4D/wiki/Install)
-- [Configuration](https://github.com/LucBerge/B4D/wiki/Configuration) / [_Configure_](https://github.com/LucBerge/B4D/wiki/Configure)
+- [Installer](https://github.com/LucBerge/B4D/wiki/Installer) / [_Install_](https://github.com/LucBerge/B4D/wiki/Install)
+- [Configurer](https://github.com/LucBerge/B4D/wiki/Configurer) / [_Configure_](https://github.com/LucBerge/B4D/wiki/Configure)
 - [Programmes](https://github.com/LucBerge/B4D/wiki/Programmes) / [_Programs_](https://github.com/LucBerge/B4D/wiki/Programs)
 - [Erreurs](https://github.com/LucBerge/B4D/wiki/Erreurs) / [_Errors_](https://github.com/LucBerge/B4D/wiki/Errors)
 
