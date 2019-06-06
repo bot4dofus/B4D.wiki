@@ -23,7 +23,7 @@ Les options sont cumulables et seront exécutées chronologiquement.
 ### 4. Lancement
 Un simple bouton permet de lancer le programme.
 
-_NB : Si celui-ci n'est pas visible, vous devez d'abord [configurer l'écran](https://github.com/LucBerge/B4D/wiki/Configuration#%C3%89cran) et [ajouter au moins un personnage](https://github.com/LucBerge/B4D/wiki/Configuration#personnages)._
+_NB : Si celui-ci n'est pas visible, vous devez d'abord [configurer l'écran](https://github.com/LucBerge/B4D/wiki/Configurer#%C3%89cran) et [ajouter au moins un personnage](https://github.com/LucBerge/B4D/wiki/Configurer#personnages)._
 
 ![](https://www.pixenli.com/image/ATUFHZW8)
 
