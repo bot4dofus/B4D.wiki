@@ -1,7 +1,6 @@
 **B4D**
 - [Accueil](https://github.com/LucBerge/B4D/wiki/Accueil) / [_Home_](https://github.com/LucBerge/B4D/wiki)
 - [Fonctionnement](https://github.com/LucBerge/B4D/wiki/Fonctionnement) / [_Functioning_](https://github.com/LucBerge/B4D/wiki/Functioning)
-- [A propos](https://github.com/LucBerge/B4D/wiki/A-propos) / [_About_](https://github.com/LucBerge/B4D/wiki/About)
 
 **Utilisation**
 - [Installation](https://github.com/LucBerge/B4D/wiki/Installation) / [_Install_](https://github.com/LucBerge/B4D/wiki/Install)
