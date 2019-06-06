@@ -1,19 +1,20 @@
-Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il a pour objectif d'automatiser les tâches répétitives tel que :
+Bot4Dofus (or Bot for Dofus) is a bot for Dofus players. The main objective is to automate repetitive tasks like :
 
-- [ ] Quêtes
-- [ ] Récoltes de ressources
-- [ ] Mise en vente/banque de ressources
-- [ ] Reproduction des dragodindes
+- [ ] Quests
+- [ ] Farming
+- [ ] Buying and selling ressources
+- [ ] Store ressources in bank
+- [ ] Animals reproduction
 - [ ] Almanax
 
-**Ce bot est capable de :**
+**This bot is able to :**
 
-- [x] Se déplacer en utilisant tous les moyens de transport
-- [x] Communiquer avec des joueurs
-- [x] Réaliser des échanges d'argent avec des joueurs
-- [ ] Gérer des combats simples
-- [ ] Connecter tous vos comptes simultanément
+- [x] Move using all type of transports
+- [x] Communicate with players
+- [x] Exchange money with players
+- [ ] Manage simple fights
+- [ ] Connect all your accounts at the same time
 
 ***
 
-Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous [Licence MIT](https://github.com/LucBerge/B4D/blob/master/LICENSE).
+This bot have been build by [@LucBerge](https://github.com/LucBerge) and is under [MIT licence](https://github.com/LucBerge/B4D/blob/master/LICENSE).
