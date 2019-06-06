@@ -39,4 +39,4 @@ _Non compatible pour l'instant_
 
 ***
 
-Encore une dernière petite étape avant de pouvoir utiliser le bot. Il faut le [configurer](https://github.com/LucBerge/B4D/wiki/Configuration).
+Encore une dernière petite étape avant de pouvoir utiliser le bot. Il faut le [configurer](https://github.com/LucBerge/B4D/wiki/Configurer).
