@@ -2,7 +2,8 @@ Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il
 
 - [ ] Quêtes
 - [ ] Récoltes de ressources
-- [ ] Mise en vente/banque de ressources
+- [ ] Vente/Achat de ressources en HDV
+- [ ] Mise en banque de ressources
 - [ ] Reproduction des dragodindes
 - [ ] Almanax
 
