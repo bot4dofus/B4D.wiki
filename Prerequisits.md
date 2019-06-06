@@ -42,4 +42,4 @@ Goals : `package`
 
 ***
 
-Now that everything is ready, you can code and [create your first program](https://github.com/LucBerge/B4D/wiki/Programs).
+Now that everything is ready, you can code and [create your first program](https://github.com/LucBerge/B4D/wiki/Create-a-program).
