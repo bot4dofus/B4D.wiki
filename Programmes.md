@@ -52,4 +52,4 @@ _Lieux, Catégorie, Sous-catégorie, Nom : Description_
 
 ***
 
-Quelque chose s'est mal passé pendant un programme ? [Signal le !](https://github.com/LucBerge/B4D/wiki/Rapports-d'erreurs)
+Quelque chose s'est mal passé pendant un programme ? [Signal le !](https://github.com/LucBerge/B4D/wiki/Erreurs)
