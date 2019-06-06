@@ -1,3 +1,7 @@
+Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous [Licence MIT](https://github.com/LucBerge/B4D/blob/master/LICENSE).
+
+***
+
 Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il a pour objectif d'automatiser les tâches répétitives tel que :
 
 - [ ] Quêtes
@@ -17,4 +21,4 @@ Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il
 
 ***
 
-Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous [Licence MIT](https://github.com/LucBerge/B4D/blob/master/LICENSE).
+Vous vous demandez pourquoi ce bot est particulier ? Regardez son [fonctionnement](https://github.com/LucBerge/B4D/wiki/Fonctionnement).
