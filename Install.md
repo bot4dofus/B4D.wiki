@@ -8,7 +8,7 @@ If multiple java versions are installed, you have to change the default version 
 
 ### Linux
 - Open a terminal
-- Write `sudo apt-get openjdk-8-jre:i386` to download and install java 32-bit.
+- Write `sudo apt-get install openjdk-8-jre:i386` to download and install java 32-bit.
 
 If multiple java versions are installed, you have to change the default version :
 - Write `sudo update-alternatives --config java` and choose java 32-bit.
