@@ -6,8 +6,8 @@ Bot4Dofus (or Bot for Dofus) is a bot for Dofus players. The main objective is t
 
 - [ ] Quests
 - [ ] Farming
-- [ ] Buying and selling ressources
-- [ ] Store ressources in bank
+- [ ] Buying and selling items
+- [ ] Store items in bank
 - [ ] Animals reproduction
 - [ ] Almanax
 
