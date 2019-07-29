@@ -21,4 +21,4 @@ Bot4Dofus (or Bot for Dofus) is a bot for Dofus players. The main objective is t
 
 ***
 
-You wonder why this bot is particular ? See [how it works](https://github.com/LucBerge/B4D/wiki/Functioning).
+You wonder why this bot is special ? See [how it works](https://github.com/LucBerge/B4D/wiki/Functioning).
