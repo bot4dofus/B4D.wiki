@@ -2,7 +2,9 @@
 This bot use java to make it compatible with all operative systems. You need java 32-bits installed on your computer.
 
 ### Windows
+- [Download and install WinPcap](https://www.winpcap.org/)
 - [Download and install java 32-bit](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+
 If multiple java versions are installed, you have to change the default version :
 - [Change java default version](https://java.com/en/download/help/update_runtime_settings.xml).
 
