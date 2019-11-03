@@ -7,10 +7,13 @@
 - Télécharger et installer libpcap `sudo apt-get install libpcap-dev`
 - [Télécharger et installer Java](https://www.java.com)
 
+### Mac
+_Si vous êtes détenteur d'un mac, vous pouvez [nous aider](https://github.com/LucBerge/B4D/issues)._
+
 ## Installation
 ### Windows
 - Télécharger la [dernière version de B4D](https://github.com/LucBerge/B4D/releases)
-- Lancer B4D en double cliquant sur B4D-yyyy.MM.dd.jar
+- Lancer B4D en double cliquant sur `B4D-yyyy.MM.dd.jar`
 
 ### Linux
 - Télécharger la [dernière version de B4D](https://github.com/LucBerge/B4D/releases)
@@ -22,7 +25,7 @@
 - Lancer B4D `sudo java -Djava.library.path="." -jar B4D.jar`
 
 ### Mac
-_Non testé_
+_Si vous êtes détenteur d'un mac, vous pouvez [nous aider](https://github.com/LucBerge/B4D/issues)._
 
 ***
 
