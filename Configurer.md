@@ -9,7 +9,7 @@ _NB : La position de la barre de chat est calculée automatiquement à partir du
 ***
 
 ## Personnages
-Toujours pour des raisons graphiques, vous devez renseigner les personnages avec lesquels vous voulez jouer. Chaque personne possède ces propres caractéristiques ainsi que la position des potions de transport.
+Toujours pour des raisons graphiques, vous devez renseigner les personnages avec lesquels vous voulez jouer. Chaque personnage possède ces propres caractéristiques ainsi que la position des potions de transport.
 
 _NB : Le nom de compte et mot de passe sont utilisés pour connecter automatiquement tous vos comptes.
 Si vous n'avez pas confiance, vous pouvez entrer un faux nom de compte et un faux mot de passe.
