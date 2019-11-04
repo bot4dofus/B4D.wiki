@@ -6,7 +6,7 @@ Mais la plus grande partie des traitements restent graphiques : traitement de pi
 ## Interaction avec l'environnement
 
 Contrairement à beaucoup d'autres bots, B4D n'envoie pas de trames Ethernet pour fonctionner.
-Cela à l'énorme avantage d'être indétectable par les serveurs Dofus. Ce bot simule des appuis clavier et des cliques de souris aux bonnes coordonnées pour interagir avec l'environnement.
+Cela a l'énorme avantage d'être indétectable par les serveurs Dofus. Ce bot simule des appuis clavier et des cliques de souris aux bonnes coordonnées pour interagir avec l'environnement.
 
 ## Librairies utilisées
 
