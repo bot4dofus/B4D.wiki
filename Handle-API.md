@@ -3,6 +3,11 @@ You need to handle API to create new programs. For this, refer to the tutorials 
 - [Message API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/MessageAPI.java)
 - [Exchange API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/ExchangeAPI.java)
 - [Transport API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/TransportAPI.java)
+- [Screen API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/ScreenAPI.java)
+- [Logger API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/LoggerAPI.java)
+- [Mouse API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/MouseAPI.java)
+- [Keyboard API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/KeyboardAPI.java)
+- [Conversion API](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/ConverterAPI.java)
 
 ***
 
