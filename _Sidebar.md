@@ -11,5 +11,5 @@
 **Contribution**
 - [Prérequis](https://github.com/LucBerge/B4D/wiki/Pr%C3%A9requis) / [_Prerequisits_](https://github.com/LucBerge/B4D/wiki/Prerequisits)
 - [Créer un programme](https://github.com/LucBerge/B4D/wiki/Cr%C3%A9er-un-programme) / [_Create a program_](https://github.com/LucBerge/B4D/wiki/Create-a-program)
-- [Prendre en main les API](https://github.com/LucBerge/B4D/wiki/Prendre-en-main-les-API) / [_Handle API_](https://github.com/LucBerge/B4D/wiki/Handle-API)
+- [Prise en main des APIs](https://github.com/LucBerge/B4D/wiki/Prise-en-main-des-APIs) / [_Getting started with APIs_](https://github.com/LucBerge/B4D/wiki/Getting-started-with-APIs)
 - [API et dev](https://github.com/LucBerge/B4D/wiki/API-et-dev) / [_API and dev_](https://github.com/LucBerge/B4D/wiki/API-and-dev)
