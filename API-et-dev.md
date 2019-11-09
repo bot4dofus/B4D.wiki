@@ -1,1 +1,1 @@
-Pour contribuer au développement du projet et aux API, [rendez-vous sur slack !](https://app.slack.com/client/TQBUQQC4C/CQ0UJ5HM1).
+Pour contribuer au développement du projet et aux API, [rendez-vous sur slack !](https://app.slack.com/client/TQBUQQC4C/CQ0UJ5HM1)
