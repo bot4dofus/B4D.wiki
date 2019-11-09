@@ -1,1 +1,1 @@
-To contribute to B4D, please contact the author at the following email adress : lucas.bergeron@outlook.fr
+To contribute to B4D, [see you on slack !](https://app.slack.com/client/TQBUQQC4C/CQ0UJ5HM1).
