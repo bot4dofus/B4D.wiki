@@ -16,29 +16,10 @@
 - Télécharger la branche dev en spécifiant 'dev' dans le champs Reference puis finish.
 - Installer la branche dev (Branches > Remote Tracking > dev (double clique))
 - Importer le projet dans Eclipse (Import > Existing Project Into Workspace)
-- Utiliser une jvm 32-bit (Build Path > Configure Build Path > Add Library).
-
-### Installer la librairie jpcap pour maven
-
-- Run > Run Configurations > Maven Build (double clique)
-- Renseigner les champs suivants : 
-
-Base directory : `${project_loc:B4D}`
-
-Goals : `install:install-file -Dfile=${basedir}/src/main/resources/net.sourceforge.jpcap-0.01.16.jar -DgroupId=net.sourceforge.jpcap -DartifactId=local -Dversion=0.01.16 -Dpackaging=jar`
-
-- Run
 
 ### Compiler le projet
 
-- Run > Run Configurations > Maven Build (double clique)
-- Renseigner les champs suivants : 
-
-Base directory : `${project_loc:B4D}`
-
-Goals : `package`
-
-- Run
+- Run > Run As > Maven Install
 
 ***
 
