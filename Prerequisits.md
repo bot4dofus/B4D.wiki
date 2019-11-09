@@ -20,7 +20,6 @@
 ### Compile the projet
 
 - Run > Run As > Maven Install
-- Set the following fields : 
 
 ***
 
