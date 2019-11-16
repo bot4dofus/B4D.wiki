@@ -1,1 +1,0 @@
-Pour contribuer au développement du projet et aux API, [rendez-vous sur slack !](bot4dofus.slack.com)
