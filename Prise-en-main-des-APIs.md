@@ -10,4 +10,4 @@ Pour créer de nouveaux programmes, il est important de prendre en main les API 
 - [API conversion](https://github.com/LucBerge/B4D/blob/master/src/main/java/fr/B4D/programs/tutorials/ConverterAPI.java)
 
 ***
-Tu as besoin d'une API qui n'existe pas encore et tu aimerais la créer ? Jette un oeil [ici](https://github.com/LucBerge/B4D/wiki/API-et-dev) !
+Tu as besoin d'une API qui n'existe pas encore et tu aimerais la créer ? Contribue au développement du bot et [rejoins-nous sur slack](bot4dofus.slack.com) !
