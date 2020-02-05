@@ -59,4 +59,6 @@ In the `Program.java` file under the `fr.B4D.program` package. You have to add y
 
 ***
 
+You can check the [to do programs list](https://github.com/LucBerge/B4D/projects/2) if you don't have any idea. Some programs cannot be done since the corresponding API doesn't exists yet.
+
 In your program, you will probably have to [use the APIs](https://github.com/LucBerge/B4D/wiki/Getting-started-with-APIs) to interact, exchange, move...
