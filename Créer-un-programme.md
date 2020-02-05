@@ -59,4 +59,6 @@ Dans le fichier `Program.java` qui se trouve dans le paquet `fr.B4D.program`. Vo
 
 ***
 
+Vous pouvez consulter la [liste des programmes à faire](https://github.com/LucBerge/B4D/projects/2) si vous n'avez pas d'idée. Certains programmes ne sont pas réalisables puisque l'API correspondante n'existe pas encore.
+
 Dans ton programme, tu auras surement besoin [d'utiliser les APIs](https://github.com/LucBerge/B4D/wiki/Prise-en-main-des-APIs) pour communiquer, échanger, te déplacer...
