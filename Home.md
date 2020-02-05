@@ -1,4 +1,4 @@
-This bot have been build by [@LucBerge](https://github.com/LucBerge) and is under [MIT licence](https://github.com/LucBerge/B4D/blob/master/LICENSE).
+This bot has been built by [@LucBerge](https://github.com/LucBerge) and is under [MIT licence](https://github.com/LucBerge/B4D/blob/master/LICENSE).
 
 ***
 
