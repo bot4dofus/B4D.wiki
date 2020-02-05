@@ -11,4 +11,4 @@ You need to handle API to create new programs. For this, refer to the tutorials 
 
 ***
 
-You need an API that doesn't exist yet and you'd like to create it ? Help us improving the bot by [joining us on slack](bot4dofus.slack.com) !
+You need an API that doesn't exist yet and you'd like to create it ? Help us improving the bot by [joining us on slack](https://bot4dofus.slack.com) !
