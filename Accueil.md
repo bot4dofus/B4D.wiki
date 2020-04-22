@@ -4,12 +4,12 @@ Ce bot à été conçu par [@LucBerge](https://github.com/LucBerge) et est sous 
 
 Bot4Dofus (ou Bot pour Dofus) est un bot à destination des joueurs de Dofus. Il a pour objectif d'automatiser les tâches répétitives tel que :
 
-- [ ] Quêtes
-- [ ] Récoltes de ressources
-- [ ] Vente/Achat de ressources en HDV
-- [ ] Mise en banque de ressources
-- [ ] Reproduction des dragodindes
-- [ ] Almanax
+- [ ] Réaliser des quêtes
+- [ ] Récolter des ressources
+- [ ] Vendre/Acheter des ressources en HDV
+- [x] Déposer/Prendre des ressources en banque
+- [ ] Reproduire des dragodindes
+- [ ] Faire l'almanax du jour
 
 **Ce bot est capable de :**
 
