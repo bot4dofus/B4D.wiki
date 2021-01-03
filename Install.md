@@ -14,12 +14,12 @@ _If you have a mac, you can [help us](https://github.com/LucBerge/B4D/issues)._
 ## Installation
 ### Windows
 - Download the [latest B4D version](https://github.com/LucBerge/B4D/releases)
-- Launch B4D by double clicking on `B4D-yyyy.MM.dd.jar`
+- Launch B4D by double clicking on the jar file
 
 ### Linux
 - Download the [latest B4D version](https://github.com/LucBerge/B4D/releases)
-- Make it executable `sudo chmod +x B4D-yyyy.MM.dd.jar`
-- Launch B4D by double clicking on `B4D-yyyy.MM.dd.jar`
+- Make it executable `sudo chmod +x B4D-*.jar`
+- Launch B4D by double clicking on the jar file
 <!--
 - Download the library libstdc++2.10 `sudo wget http://archive.debian.org/debian/pool/main/g/gcc-2.95/libstdc++2.10-glibc2.2_2.95.4-27_i386.deb`
 - Install the library `sudo dpkg -i libstdc++2.10-glibc2.2_2.95.4-27_i386.deb`
