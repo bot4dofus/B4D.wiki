@@ -1,7 +1,7 @@
 ## Architecture
-- `fr.B4D.program` contains the program API, you don't need to change this files to create a program.
+- `fr.B4D.program` contains the program API, you don't need to change the files to create a program.
 - `fr.B4D.programs.tutorials` contains all the tutorials.
-- `fr.B4D.programs.[categorie]` contains all the programs related to a specific category.
+- `fr.B4D.programs.[category]` contains all the programs related to a specific category.
 
 ## Create the class
 
