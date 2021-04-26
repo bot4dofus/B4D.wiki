@@ -27,4 +27,4 @@ Pour créer de nouveaux programmes, il est important de prendre en main les API 
 
 ***
 
-Tu as besoin d'attendre un événement particulier mais celui-ci n'est pas encore parsé ? Regarde comment [parser une trame dofus](https://github.com/LucBerge/B4D/projects/1).
+Tu as besoin d'attendre un événement particulier mais celui-ci n'est pas encore parsé ? Regarde comment [parser une trame dofus](https://github.com/LucBerge/B4D/wiki/Support-new-socket-parsing).
