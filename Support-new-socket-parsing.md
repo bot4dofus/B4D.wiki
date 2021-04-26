@@ -4,6 +4,10 @@ B4D can read incoming sockets from the Dofus server. While creating you API, you
 
 Explain the dofus socket structure
 
+| ID | Flags| Length | Payload | Checksum |
+|:--:|:----:|:------:|:-------:|:--------:|
+| 1  | 1    | *      | *       | *        |
+
 ## Prerequisits
 
 + Download and install WireShark
@@ -17,21 +21,38 @@ Explain the dofus socket structure
 The objective of this step is to identify, in WireShark, the sockets you are looking for.
 
 + Open a terminal and paste the following command to identify the dofus server you are connected to:
-`xxx`
-+ In WireShark, add an ip filter to see the incoming sockets from the server.
-+ In the dofus chat, copy a word that someone said. eg: "kamas".
+`netstat -a -p TCP -n | findstr :5555`
+
+![](https://www.pixenli.com/image/sWthlzuw)
+
++ In WireShark, add an ip filter to see the incoming sockets from the server: 
+`ip.src == 172.65.232.71`
+
+![](https://www.pixenli.com/image/psII6m9L)
+
++ In the dofus chat, copy a word that someone said. eg: "Kamas".
 + In WireShark, add a content filter to see the sockets containing the word.
-+ In WireShark, identify the socket id.
-+ In WireShark, add a byte filter to see the sockets starting with this id.
+`ip.src == 172.65.232.71 && frame contains "Kamas"`
+
+![](https://www.pixenli.com/image/DXuveXN3)
+
++ In WireShark, identify the socket id (0x03 in V2.59).
+
+![](https://www.pixenli.com/image/Bue6J-kj)
+
++ In WireShark, add a byte filter to see the sockets starting with this id:
+`ip.src == 172.65.232.71 && data[0] == 03`
+
+![](https://www.pixenli.com/image/WeBFNPRh)
 
 The displayed sockets are now chat messages only. Those are the one you'll need to reverse engineer and parse.
 
-### Step 2 : Reverse Engineer
+### Step 2 : Reverse Engineer the socket
 
-This step is most complicated and long one. You'll have to find the payload structure from scratch without any documentation.
+This step is the most complicated and long one. You'll have to find the payload structure from scratch without any documentation.
 There are multiple ways of doing it. Here is a list of tips you can do:
 
-+ Start by collecting a lot of sockets in WireShark and save the recording in a local file. You can then work from this file in offline without Dofus.
++ Start by collecting a lot of sockets in WireShark and save the records in a local file. You can then work from this file in offline without Dofus.
 + In the recorded sockets, find the common bytes to identify the delimiters.
 + You can also force the event to happend and look for the location of the expected data in the socket.
 
@@ -39,7 +60,9 @@ Be patient and try hard, ask for help if needed...
 
 The payload structure I found for chat messages is the following:
 
-
+| Channel ID | Message length | Message | 0x5e | Id something | Length something | Something | Something else | Pseudo length | Pseudo | ... |
+|:----------:|:--------------:|:-------:|:----:|:------------:|:----------------:|:---------:|:--------------:|:-------------:|:------:|:---:|
+| 1          | 2              | *       | 1    | 3            | 2                | *         | 8              | 2             | *      | ... |
 
 ### Step 3 : Create the parser
 
