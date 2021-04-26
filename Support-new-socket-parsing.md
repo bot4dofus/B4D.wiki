@@ -4,9 +4,9 @@ B4D can read incoming sockets from the Dofus server. While creating you API, you
 
 Dofus sockets have the following structure:
 
-| ID | Flags| Length | Payload | Checksum ? |
-|:--:|:----:|:------:|:-------:|:----------:|
-| 1  | 1    | *      | *       | *          |
+| ID | Flags| Length | Payload | 0x00 0x00 | Checksum ? |
+|:--:|:----:|:------:|:-------:|:---------:|:----------:|
+| 1  | 1    | 2 - 3  | *       | 2         | 4          |
 
 The only field you'll need to reverse engineer is the payload, you don't have to parse the rest. 
 
@@ -68,7 +68,7 @@ The payload structure I found for chat messages is the following:
 
 The relevant data are the channel id, the text and the pseudo of the player.
 
-[![](https://www.pixenli.com/image/891q5Rqy)](https://www.pixenli.com/image/891q5Rqy)
+[![](https://www.pixenli.com/image/4bI4Z-WX)](https://www.pixenli.com/image/4bI4Z-WX)
 
 ### Step 3 : Create the parser
 
