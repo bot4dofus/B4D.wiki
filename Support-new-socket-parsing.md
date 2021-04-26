@@ -2,15 +2,17 @@ B4D can read incoming sockets from the Dofus server. While creating you API, you
 
 ## Dofus socket structure
 
-Explain the dofus socket structure
+Dofus sockets have the following structure:
 
-| ID | Flags| Length | Payload | Checksum |
-|:--:|:----:|:------:|:-------:|:--------:|
-| 1  | 1    | *      | *       | *        |
+| ID | Flags| Length | Payload | Checksum ? |
+|:--:|:----:|:------:|:-------:|:----------:|
+| 1  | 1    | *      | *       | *          |
+
+The only field you'll need to reverse engineer is the payload, you don't have to parse the rest. 
 
 ## Prerequisits
 
-+ Download and install WireShark
++ Download and install [WireShark](https://www.wireshark.org/)
 + Start Dofus and connect to a server
 + Start WireShark and start listening
 
@@ -65,6 +67,8 @@ The payload structure I found for chat messages is the following:
 | 1          | 2           | *    | 1    | 3            | 2                | *         | 8              | 2             | *      | ... |
 
 The relevant data are the channel id, the text and the pseudo of the player.
+
+[![](https://www.pixenli.com/image/891q5Rqy)](https://www.pixenli.com/image/891q5Rqy)
 
 ### Step 3 : Create the parser
 
