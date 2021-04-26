@@ -70,6 +70,12 @@ The relevant data are the channel id, the text and the pseudo of the player.
 
 [![](https://www.pixenli.com/image/4bI4Z-WX)](https://www.pixenli.com/image/4bI4Z-WX)
 
+The correspondance for channel id is the following: 
+
+| General | Team | Guild | Allies | Group | Business | Recruitment | Private | Information | Fight | Promotion | Kolizeum | Community |
+|:-------:|:----:|:-----:|:------:|:-----:|:--------:|:-----------:|:-------:|:-----------:|:-----:|:---------:|:--------:|:---------:|
+| 0x04    | 0x09 | ?     | ?      | ?     | 0x05     | 0x06        | 0x09    | ?           | ?     | ?         | ?        | ?         |
+
 ### Step 3 : Create the parser
 
 + In the package `fr.B4D.socket.event`, create a new event class extending the `DofusEvent` class. This class will represent your dofus event once parsed. It must be a simple class containing attributs and the getters. The attributs can only be defined in the constructor.
