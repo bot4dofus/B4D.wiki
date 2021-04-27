@@ -62,7 +62,7 @@ Be patient and try hard, ask for help if needed...
 
 The payload structure I found for chat messages is the following:
 
-| Channel ID | Text length | Text | 0x5e | Id something | Length something | Something | Something else | Pseudo length | Pseudo | ... |
+| Channel ID | Text length | Text | 0x60 | Id something | Length something | Something | Something else | Pseudo length | Pseudo | ... |
 |:----------:|:-----------:|:----:|:----:|:------------:|:----------------:|:---------:|:--------------:|:-------------:|:------:|:---:|
 | 1          | 2           | *    | 1    | 3            | 2                | *         | 8              | 2             | *      | ... |
 
